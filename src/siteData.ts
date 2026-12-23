@@ -22,7 +22,7 @@ export const business = {
   phoneLink: "+12602417826",
   email: "Gordon69jg@gmail.com",
   freeNote: "Feel free to reach out! Questions are FREE!",
-  logo: "", // e.g. "/images/logo.png"
+  logo: "/PBJLogo.png",
 };
 
 // ---------- Navigation links (the id must match a section id) ----------
