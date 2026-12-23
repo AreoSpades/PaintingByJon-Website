@@ -1,3 +1,4 @@
 # Copy this file to ".dev.vars" (same folder) for local testing.
 # ".dev.vars" is git-ignored, so the real key never reaches GitHub.
 GOOGLE_PLACES_API_KEY=replace-with-your-google-api-key
+
