@@ -1,0 +1,75 @@
+/* ============================================================
+   index.css: the site-wide look.
+   Change colors and fonts HERE and the whole site updates.
+   ============================================================ */
+
+:root {
+  /* ---------- Brand colors ---------- */
+  --brand-orange: #f89e57; /* main background color */
+  --brand-orange-dark: #e98532; /* hover state for orange things */
+  --brand-brown: #4a2a0c; /* text + buttons */
+  --brand-brown-dark: #331c06; /* headings */
+  --surface: #fff6ea; /* cream sections */
+  --card: #ffffff; /* cards */
+  --accent-green: #1a9a8a; /* checkmarks / small accents */
+
+  /* ---------- Fonts ---------- */
+  --font-display: "Bangers", "Impact", sans-serif; /* big headlines */
+  --font-body: "Space Mono", ui-monospace, Consolas, monospace;
+
+  /* ---------- Shape + shadows ---------- */
+  --radius: 18px;
+  --shadow-soft: 0 6px 20px rgba(70, 41, 13, 0.12);
+  --shadow-lift: 0 14px 32px rgba(70, 41, 13, 0.22);
+
+  /* ---------- Layout ---------- */
+  --nav-height: 72px;
+}
+
+/* smooth scrolling for the nav links */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--brand-brown);
+  background: var(--surface);
+}
+
+h1,
+h2,
+h3 {
+  color: var(--brand-brown-dark);
+  line-height: 1.15;
+}
+
+/* section headings (e.g. "Services I provide!") */
+h2 {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: clamp(1.7rem, 4vw, 2.4rem);
+  margin-bottom: 0.5rem;
+}
+
+a {
+  color: inherit;
+}
+
+/* Every section scrolls to just below the sticky nav */
+section {
+  scroll-margin-top: var(--nav-height);
+}
+
+/* respect people who turn animations off in their OS settings */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+  }
+}
