@@ -12,7 +12,7 @@
 export const googleConfig = {
   // Jon's Google Place ID (starts with "ChIJ...").
   // Find it with Google's Place ID Finder, then paste it here.
-  placeId: "ChIJO6_BmoDjFYgRDfIhmCKrlww",
+  placeId: "ChIJZyOtiIvlFYgRD_qkc-9ikqk",
 
   // language for review text / labels that Google returns
   languageCode: "en",
